@@ -5,7 +5,7 @@
 | DATE_FORMAT(,'%Y-%m-%d %H:%i:%s') | date_format()/time_format() |
 | sysdate | now()/sysdate() | <a href="#1">now()与sysdate()区别</a> |
 | rownum = 1 | limit 1 | 中等文本 |
-| COUNT (1) | COUNT(1) | mysql不能有空格，oracle无所谓 |
+| COUNT (1) | COUNT(1) | `COUNT`与`(1)`:mysql不能有空格，oracle无所谓 |
 | sysdate-numtodsinterval(20,'minute') | date_sub(sysdate(),interval 20 minute) | 日期相减(date_sub)，日期相加(date_add) |
 | merge into | insert into ON DUPLICATE KEY UPDATE |
 | START WITH 条件1 CONNECT BY PRIOR 条件2 | 还没找到合适解决方案。。。 |
