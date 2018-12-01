@@ -4,7 +4,7 @@
 | NVL() | IFNULL(expression_1,expression_2) |
 | to_char() | date_format()/time_format() | 例:DATE_FORMAT(now(),'%Y-%m-%d %H:%i:%s') |
 | sysdate | now()/sysdate() | <a href="#1">now()与sysdate()区别</a> |
-| rownum = 1 | limit 1 | 中等文本 |
+| rownum = 1 | limit 1 |
 | COUNT (1) | COUNT(1) | `COUNT`与`(1)`:mysql不能有空格，oracle无所谓 |
 | sysdate-numtodsinterval(20,'minute') | date_sub(sysdate(),interval 20 minute) | 日期相减(date_sub)，日期相加(date_add) |
 | merge into | insert into ON DUPLICATE KEY UPDATE |
