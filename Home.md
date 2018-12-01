@@ -2,7 +2,7 @@
 | oracle | mysql | 描述 |
 | ------ | ------ | ------ |
 | NVL() | IFNULL(expression_1,expression_2) |
-| DATE_FORMAT(,'%Y-%m-%d %H:%i:%s') | date_format()/time_format() |
+| to_char() | date_format()/time_format() | 例:DATE_FORMAT(now(),'%Y-%m-%d %H:%i:%s') |
 | sysdate | now()/sysdate() | <a href="#1">now()与sysdate()区别</a> |
 | rownum = 1 | limit 1 | 中等文本 |
 | COUNT (1) | COUNT(1) | `COUNT`与`(1)`:mysql不能有空格，oracle无所谓 |
