@@ -3,7 +3,7 @@
 | ------ | ------ | ------ |
 | NVL() | IFNULL(expression_1,expression_2) |
 | DATE_FORMAT(,'%Y-%m-%d %H:%i:%s') | date_format()/time_format() |
-| sysdate | now()/sysdate() | <a href="#区别">now()与sysdate()区别</a> |
+| sysdate | now()/sysdate() | <a href="#1">now()与sysdate()区别</a> |
 | rownum = 1 | limit 1 | 中等文本 |
 | COUNT (1) | COUNT(1) | mysql不能有空格，oracle无所谓 |
 | sysdate-numtodsinterval(20,'minute') | date_sub(sysdate(),interval 20 minute) | 日期相减(date_sub)，日期相加(date_add) |
@@ -12,7 +12,7 @@
 | listagg(b.dept_code, ',') within group(order by b.dept_code) as deptCode | group_concat(b.dept_code order by b.dept_code asc separator ',') as deptCode | 行转列 |
 
 				
-<a name="区别">区别</a>
+#### <a name="1">now()与sysdate()区别</a>
 ```sql
 mysql> select now() as '睡眠前', sleep(3), now() as '睡眠后';
 +---------------------+----------+---------------------+
