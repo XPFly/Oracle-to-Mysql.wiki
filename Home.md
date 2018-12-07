@@ -8,7 +8,7 @@
 | COUNT (1) | COUNT(1) | `COUNT`与`(1)`之间:mysql不能有空格，oracle无所谓 |
 | sysdate-numtodsinterval(20,'minute') | date_sub(sysdate(),interval 20 minute) | 日期相减(date_sub)，日期相加(date_add) |
 | merge into | insert into ON DUPLICATE KEY UPDATE |
-| START WITH 条件1 CONNECT BY PRIOR 条件2 | 还没找到合适解决方案。。。 |
+| START WITH 条件1 CONNECT BY PRIOR 条件2 | 自定义函数 | [参考《Mysql中的递归层次查询》](https://blog.csdn.net/zhangpengself520/article/details/77451805) |
 | listagg(b.dept_code, ',') within group(order by b.dept_code) as deptCode | group_concat(b.dept_code order by b.dept_code asc separator ',') as deptCode | 行转列 |
 
 				
@@ -30,6 +30,7 @@ mysql> select sysdate() as '睡眠前', sleep(3), sysdate() as '睡眠后';
 +---------------------+----------+---------------------+
 1 row in set (3.01 sec)
 ```
+
 
 								  				
 									
